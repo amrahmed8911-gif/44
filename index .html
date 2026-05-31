@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>البرامج التحفيزية - مايو 2026</title>
+
+<style>
+body{
+    font-family:Tahoma, Arial, sans-serif;
+    background:linear-gradient(135deg,#3e2723,#5d4037,#8d6e63);
+    margin:0;
+    padding:20px;
+    color:#fff;
+}
+
+.container{
+    max-width:950px;
+    margin:auto;
+    background:#ffffff;
+    color:#333;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.header{
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(90deg,#6d4c41,#8d6e63);
+    border-radius:12px;
+    font-size:24px;
+    font-weight:bold;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.section{
+    margin-bottom:15px;
+    line-height:1.9;
+    font-size:16px;
+}
+
+.highlight{
+    color:#6d4c41;
+    font-weight:bold;
+}
+
+.link{
+    text-align:center;
+    margin:25px 0;
+}
+
+.link a{
+    background:#6d4c41;
+    color:#fff;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.link a:hover{
+    background:#4e342e;
+}
+
+.countdown{
+    text-align:center;
+    background:#f5f5f5;
+    padding:15px;
+    border-radius:10px;
+    margin:20px 0;
+    font-size:20px;
+    font-weight:bold;
+    color:#5d4037;
+}
+
+.footer{
+    margin-top:25px;
+    text-align:center;
+    font-weight:bold;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        🎯 البرامج التحفيزية الشهرية - مايو 2026
+    </div>
+
+    <div class="countdown" id="countdown">
+        ⏳ جاري حساب الوقت المتبقي...
+    </div>
+
+    <div class="section">
+        السادة / مدراء المناطق الموقرين
+        <br>
+        تحية طيبة وبعد ،،،
+    </div>
+
+    <div class="section">
+        نرفق لكم رابط ترشيح الموظفين للبرامج التحفيزية الشهرية عن شهر
+        <span class="highlight">مايو 2026م</span>،
+        ونؤكد على ضرورة الالتزام بعدم ترشيح من فاز خلال مدة تقل عن
+        <span class="highlight">(6) أشهر</span>
+        سابقة.
+    </div>
+
+    <div class="section">
+        كما نود إفادتكم بأن
+        <span class="highlight">ترشيح المشرفين يتم من قبل مدراء الأقاليم</span>،
+        على أن يقتصر الترشيح على
+        <span class="highlight">مشرف واحد فقط لكل إقليم</span>،
+        وفقاً للضوابط والمعايير المعتمدة للبرامج التحفيزية.
+        <br><br>
+
+        <span class="highlight">الأقاليم المشمولة:</span>
+        <br>
+        الوسطى – الغربية – الجنوبية – الشمالية والقصيم والشرقية – الخليج (الإمارات وعُمان) – دولة الكويت
+    </div>
+
+    <div class="link">
+        <a href="https://forms.cloud.microsoft/r/inTPvi0CaE?origin=lprLink" target="_blank">
+            اضغط هنا لرفع أسماء المرشحين
+        </a>
+    </div>
+
+    <div class="section">
+        يرجى مراعاة عدم ترشيح أي موظف سبق له الفوز خلال فترة الستة (6) أشهر السابقة،
+        مع ضرورة
+        <span class="highlight">توضيح أسباب التقييم بشكل دقيق</span>
+        عند رفع الترشيح،
+        حيث لن يتم اعتماد أي ترشيح غير مرفق بأسباب واضحة.
+    </div>
+
+    <div class="section">
+        علماً بأنه سيتم
+        <span class="highlight">إغلاق الترشحات وسحب البيانات بتاريخ 04/06/2026م</span>،
+        لذا نأمل سرعة استكمال الترشيحات قبل الموعد المحدد.
+    </div>
+
+    <div class="footer">
+        جزيل الشكر والتقدير ،،،
+    </div>
+
+</div>
+
+<script>
+
+// نهاية يوم 04 يونيو 2026 بتوقيت السعودية
+var countDownDate = new Date("2026-06-04T23:59:59+03:00").getTime();
+
+var x = setInterval(function() {
+
+    var now = new Date().getTime();
+    var distance = countDownDate - now;
+
+    if (distance <= 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML =
+        "🔒 تم إغلاق الترشحات بتاريخ 04/06/2026";
+        return;
+    }
+
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").innerHTML =
+    "⏳ الوقت المتبقي: " +
+    days + " يوم | " +
+    hours + " ساعة | " +
+    minutes + " دقيقة | " +
+    seconds + " ثانية";
+
+}, 1000);
+
+</script>
+
+</body>
+</html>
